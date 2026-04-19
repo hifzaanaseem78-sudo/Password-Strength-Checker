@@ -1,0 +1,47 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+body {
+    background-color: #A799B7;
+}
+
+.container {
+  width: 20rem; /* Adjust width as needed */
+  padding: 3rem;
+  background-color: #93B7BE;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 0 auto; /* Centers the container horizontally */
+  /* For vertical centering of the form within the viewport: */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.password-input {
+    height: 1rem;
+    width: 100%;
+    font-size: 1rem;
+    border-radius: .5rem;
+}
+
+.strength-bar {
+    height: 8px;
+    width: 100%;
+    /* border: 1px solid black; */
+    margin-top: 0.5rem;
+    background-color: #eee;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.strength-fill {
+  height: 100%;
+  width: 0%;
+  background-color: red;
+  transition: 0.3s;
+}
